@@ -1,4 +1,4 @@
 OpenAM supports the following authentication.
 
-* [WebAuthn](WebAuthn)
+* [WebAuthn](WebAuthn-(en))
 
