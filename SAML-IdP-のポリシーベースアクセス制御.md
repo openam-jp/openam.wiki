@@ -42,7 +42,7 @@ jp.co.osstech.oam.saml2.plugins.PolicyCheckIDPAdapter
 | 項目名| 設定 |
 |:---------------------|:---------------------------------------------|
 | Id | SAML2ProviderService |
-| パターン | (任意) |
+| 名前 | (任意) |
 | リソースタイプ | (作成したリソースタイプの名前) |
 
 ![新規プロバイダポリシーセット](images/ja/saml2/saml2-policy-policyset2.png "新規プロバイダポリシーセット")
@@ -56,7 +56,7 @@ jp.co.osstech.oam.saml2.plugins.PolicyCheckIDPAdapter
 | 項目名| 設定 |
 |:---------------------|:---------------------------------------------|
 | 名前 | (任意) |
-| パターン | idpEntityID=\*&spEntityID=\* |
+| リソースタイプ | (作成したリソースタイプの名前) |
 | リソース | 対象となる IdP と SP の Entity ID を指定 |
 
 ![新規ポリシー](images/ja/saml2/saml2-policy-policy1.png "新規ポリシー")
