@@ -90,7 +90,7 @@ Note that this setting is not required when using embeded OpenDJ as a user data 
 
 ### The Directory server for authentication devices
 
-Prepare a directory server for the authentication device. Usually, it is assumed to be used together with an OpenLDAP server for users.
+Prepare a directory server for the authentication device. Usually, it is assumed to be used together with an LDAP server for users.
 
 The authentication device directory server must implement an LDAP schema for the authentication device. By default, [this schema](https://github.com/osstech-jp/fido2-ldap-demo/blob/master/ldap/fido2.schema) is assumed to be used.
 
