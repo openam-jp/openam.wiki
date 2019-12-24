@@ -1,5 +1,5 @@
 
-Release Date : 
+Release Date : December 23, 2019
 
 ## New Features
 
